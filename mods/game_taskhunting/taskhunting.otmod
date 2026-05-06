@@ -1,0 +1,11 @@
+Module
+  name: game_taskhunting
+  description: Task Board System
+  author: Oni World
+  website: 
+  sandboxed: true
+  autoload-priority: 1006
+  minClientVersion: 1511
+  scripts: [ taskhunting_utility, taskhunting_preferred, taskhunting_bounty, taskhunting_weekly, taskhunting_shop, taskhunting ]
+  @onLoad: init()
+  @onUnload: terminate()

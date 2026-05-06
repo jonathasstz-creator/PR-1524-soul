@@ -1,3 +1,13 @@
 *
 !/README.txt
 !.gitignore
+!game_proficiency/
+game_proficiency/*
+!game_proficiency/*.lua
+!game_proficiency/*.otmod
+!game_proficiency/*.otui
+!game_taskhunting/
+game_taskhunting/*
+!game_taskhunting/*.lua
+!game_taskhunting/*.otmod
+!game_taskhunting/*.otui
